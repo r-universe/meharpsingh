@@ -1,5 +1,16 @@
 [submodule ".registry"]
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
 	branch = HEAD
+[submodule "tandemlogbook"]
+	path = tandemlogbook
+	url = https://github.com/cran/tandemlogbook
+[submodule "tandemparity"]
+	path = tandemparity
+	url = https://github.com/cran/tandemparity
+[submodule "tandempdv"]
+	path = tandempdv
+	url = https://github.com/cran/tandempdv
+[submodule "tandemverse"]
+	path = tandemverse
+	url = https://github.com/cran/tandemverse
